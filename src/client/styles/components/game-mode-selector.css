@@ -932,7 +932,7 @@ body:not(.in-game) .pf-map-preview-img {
 
 /* Modifier pill — accent edge + tint, not a solid block (reads as a tag). */
 .pf-pill--accent {
-  color: var(--age-accent-hi);
+  color: var(--age-accent); /* a11y: accent-hi on accent-dim was 4.16:1 */
   background: var(--age-accent-dim);
   border: 1px solid color-mix(in srgb, var(--age-accent) 60%, var(--hairline));
   box-shadow: 0 0 8px color-mix(in srgb, var(--age-glow) 60%, transparent);

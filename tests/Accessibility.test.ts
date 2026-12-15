@@ -39,4 +39,9 @@ describe("landing page accessibility", () => {
     expect(css).toMatch(/page-footer footer\s*\{\s*color:\s*var\(--text-dim\)/);
     expect(ratio(dim, bg)).toBeGreaterThanOrEqual(4.5);
   });
+
+  it("accent pill text uses the darker accent (4.5:1 on the dim fill)", () => {
+    const css = read("src/client/styles/components/game-mode-selector.css");
+    expect(css).toMatch(/\.pf-pill--accent\s*\{\s*color:\s*var\(--age-accent\);/);
+  });
 });
