@@ -485,6 +485,10 @@ body:not(.in-game) .nav-menu-item {
   font-family: var(--font-display);
   letter-spacing: 0.04em;
 }
+/* a11y 2026-12-15: footer text was gold-bright at 75% on parchment (3.87:1); dim ink gives >= 4.5:1 */
+body:not(.in-game) page-footer footer {
+  color: var(--text-dim);
+}
 body:not(.in-game) footer img[src*="icons/"],
 body:not(.in-game) footer a > svg {
   filter: brightness(0) opacity(0.78);

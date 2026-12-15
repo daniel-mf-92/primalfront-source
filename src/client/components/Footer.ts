@@ -18,6 +18,7 @@ export class Footer extends LitElement {
         >
           <a
             href="#"
+            aria-label="GitHub"
             class="opacity-60 hover:opacity-100 hover:scale-110 transition-all"
           >
             <img
@@ -29,6 +30,7 @@ export class Footer extends LitElement {
           </a>
           <a
             href="#"
+            aria-label="Reddit"
             class="opacity-60 hover:opacity-100 hover:scale-110 transition-all"
           >
             <svg
@@ -44,6 +46,7 @@ export class Footer extends LitElement {
           </a>
           <a
             href="#"
+            aria-label="Discord"
             class="opacity-60 hover:opacity-100 hover:scale-110 transition-all"
           >
             <svg
@@ -58,6 +61,7 @@ export class Footer extends LitElement {
           </a>
           <a
             href="#"
+            aria-label="Wiki"
             class="opacity-60 hover:opacity-100 hover:scale-110 transition-all"
           >
             <img
